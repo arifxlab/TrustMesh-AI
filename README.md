@@ -15,7 +15,7 @@ TrustMesh-AI is the access-control foundation for a planned AI knowledge platfor
 - **Roles:** `owner`, `admin`, `member` and `viewer`, enforced by reusable FastAPI dependencies.
 
 ```mermaid
-flowchart LR
+flowchart TD
     R["Request"] --> T{"Valid JWT?"}
     T -->|"no"| E1["401"]
     T -->|"yes"| M{"Member of the<br/>organization?"}
